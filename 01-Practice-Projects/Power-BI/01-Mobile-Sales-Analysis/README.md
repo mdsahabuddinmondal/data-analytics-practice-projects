@@ -138,7 +138,7 @@ Through this project, I gained practical experience in:
 
 ## 📸 Dashboard Preview
 
-![Mobile Sales Analysis Dashboard](dashboard-preview.png)
+![Mobile Sales Analysis Dashboard](Dashboard-Preview.png)
 
 ## 🙏 Acknowledgements
 
