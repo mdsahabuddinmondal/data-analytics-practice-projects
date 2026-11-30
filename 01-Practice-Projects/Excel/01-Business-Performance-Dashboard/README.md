@@ -83,7 +83,7 @@ The dashboard provides an overview of:
 
 ## 📸 Dashboard Preview
 
-![Business Performance Dashboard](dashboard_preview.png)
+![Business Performance Dashboard](dashboard-preview.png)
 
 ## 📁 Project File
 
