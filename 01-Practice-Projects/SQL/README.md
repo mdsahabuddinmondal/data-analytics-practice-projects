@@ -1,3 +1,3 @@
 # SQL Practice Projects
 
-My SQL practice projects using PostgreSQL.
+My SQL practice projects.
