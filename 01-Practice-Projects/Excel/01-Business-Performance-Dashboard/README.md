@@ -1,41 +1,61 @@
-# 📊 Business Performance Dashboard | Microsoft Excel
+# 📊 Business Performance Dashboard | Excel
+
+<p align="center">
+  <strong>An Interactive Business Performance & Profitability Dashboard Built with Microsoft Excel</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel">
+  <img src="https://img.shields.io/badge/Project-Data%20Analytics-blue?style=for-the-badge" alt="Data Analytics">
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Completed">
+</p>
+
+---
 
 ## 📌 Project Overview
 
-This project focuses on analysing business performance using Microsoft Excel. It explores revenue, profitability, sales trends, sales channel contributions, and regional performance through an interactive dashboard.
+The **Business Performance Dashboard** is an interactive Excel-based data analytics project designed to analyse business performance, revenue generation, and profitability.
 
-This is a guided practice project created with the help of my instructor as part of my Data Analytics learning journey.
+The dashboard provides insights into monthly sales trends, regional performance, country-wise revenue, and sales channel contributions through interactive visualisations and dynamic filters.
+
+This is my **first Excel practice project**, developed with guidance from my instructor as part of my Data Analytics learning journey.
 
 ## 🎯 Project Objectives
 
 - Analyse overall business revenue and profitability.
-- Track monthly revenue and gross profit trends.
-- Identify top-performing countries by revenue.
-- Understand revenue distribution across different sales channels.
-- Compare business performance across different regions.
-- Analyse geographical revenue distribution.
-- Build an interactive dashboard using Excel.
-
-## 📂 Workbook Structure
-
-The Excel workbook contains three worksheets:
-
-1. **Data** – Contains the original business dataset.
-2. **Pivot Table** – Contains Pivot Tables used for data analysis.
-3. **Dashboard** – Presents key business metrics and interactive visualisations.
+- Monitor monthly revenue and gross profit trends.
+- Identify the top-performing countries by revenue.
+- Evaluate revenue contributions across different sales channels.
+- Compare business performance across regions.
+- Explore geographical revenue distribution.
+- Develop an interactive dashboard using Microsoft Excel.
 
 ## 🛠️ Tools & Technologies
 
-- Microsoft Excel
-- Pivot Tables
-- Pivot Charts
-- Excel Slicers
-- Data Visualisation
-- Dashboard Design
+| Tool / Feature | Purpose |
+|---|---|
+| Microsoft Excel | Data analysis and dashboard development |
+| Pivot Tables | Data summarisation and analysis |
+| Pivot Charts | Visual representation of business metrics |
+| Excel Slicers | Interactive data filtering |
+| Data Visualisation | Identifying trends and patterns |
+| Dashboard Design | Presenting business insights |
+
+## 📂 Workbook Structure
+
+The Excel workbook consists of three worksheets:
+
+| Worksheet | Description |
+|---|---|
+| **Data** | Original business dataset |
+| **Pivot Table** | Pivot Tables used for data analysis |
+| **Dashboard** | Interactive dashboard with KPIs, charts, and visualisations |
 
 ## 📊 Dashboard Features
 
-### Key Performance Indicators (KPIs)
+### 1. Key Performance Indicators (KPIs)
+
+The dashboard tracks six important business metrics:
 
 - Total Revenue
 - Total Gross Profit
@@ -44,7 +64,9 @@ The Excel workbook contains three worksheets:
 - Total Orders
 - Cost of Goods Sold (COGS)
 
-### Sales & Profitability Analysis
+### 2. Sales & Profitability Analysis
+
+The dashboard includes the following visualisations:
 
 - Monthly Revenue & Gross Profit Trends
 - Top 5 Countries by Revenue
@@ -52,49 +74,62 @@ The Excel workbook contains three worksheets:
 - Region-wise Revenue Comparison
 - Country-wise Revenue Map Visualisation
 
-### Interactive Filters
+### 3. Interactive Filters
+
+Users can dynamically explore the data using three Excel slicers:
 
 - Country
 - Product Category
 - Quarter
 
-All dashboard components are interactive and respond dynamically to the selected slicers.
+All connected dashboard components respond dynamically to slicer selections, allowing users to explore different aspects of business performance.
 
-## 📈 Key Business Metrics
+## 📈 Business Insights
 
-The dashboard provides an overview of:
+The dashboard helps explore:
 
-- Overall revenue generation.
-- Gross profit and profit margin.
+- Overall revenue generation and profitability.
+- Gross profit performance and profit margins.
 - Monthly sales and profitability trends.
-- Country-wise revenue performance.
-- Sales channel contribution.
-- Regional business performance.
-
-## 📚 Key Learnings
-
-- Working with business datasets in Excel.
-- Creating and analysing Pivot Tables.
-- Building interactive dashboards.
-- Using slicers to filter data dynamically.
-- Creating different types of charts and visualisations.
-- Analysing business performance and profitability.
-- Presenting data through visual storytelling.
+- Top-performing countries.
+- Revenue contribution by sales channel.
+- Regional differences in business performance.
 
 ## 📸 Dashboard Preview
 
-![Business Performance Dashboard](dashboard-preview.png)
+<p align="center">
+  <img src="dashboard-preview.png" alt="Business Performance Dashboard Preview" width="100%">
+</p>
 
-## 📁 Project File
+## 📁 Project Files
 
-- `Business-Performance-Dashboard.xlsx` – Complete Excel workbook containing the Data, Pivot Table, and Dashboard worksheets.
+| File | Description |
+|---|---|
+| `Business-Performance-Dashboard.xlsx` | Complete Excel workbook containing the original dataset, Pivot Tables, and interactive dashboard |
+| `dashboard-preview.png` | Screenshot of the completed dashboard |
 
-## 🙏 Credits
+## 📚 Key Learnings
 
-Special thanks to **[Satish Dhawale](https://www.linkedin.com/in/satish-dhawale/), Founder of SkillCourse**, for providing the tutorial and guidance that helped me complete this practice project.
+Through this project, I gained practical experience in:
 
-I developed and explored this dashboard as part of my journey to improve my Microsoft Excel and Data Analytics skills.
+- Working with business datasets in Microsoft Excel.
+- Creating and analysing Pivot Tables.
+- Building interactive Excel dashboards.
+- Connecting slicers with dashboard visualisations.
+- Creating different types of charts.
+- Analysing business performance and profitability.
+- Presenting data through effective visual storytelling.
+
+## 🙏 Credits & Acknowledgements
+
+Special thanks to **[Satish Dhawale](https://www.linkedin.com/in/satish-dhawale/)**, Founder of **SkillCourse**, for providing the tutorial and guidance that helped me complete this practice project.
+
+I completed this project as part of my ongoing journey to strengthen my Microsoft Excel and Data Analytics skills.
 
 ---
 
-**First Excel Practice Project | Data Analytics Learning Journey**
+<p align="center">
+  <strong>📊 First Excel Practice Project | Data Analytics Learning Journey</strong>
+  <br>
+  <sub>Learning • Analysing • Improving</sub>
+</p>
