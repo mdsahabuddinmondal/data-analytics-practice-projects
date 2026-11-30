@@ -87,7 +87,7 @@ The dashboard provides an overview of:
 
 ## 📁 Project File
 
-- `Business_Performance_Dashboard.xlsx` – Complete Excel workbook containing the Data, Pivot Table, and Dashboard worksheets.
+- `Business-Performance-Dashboard.xlsx` – Complete Excel workbook containing the Data, Pivot Table, and Dashboard worksheets.
 
 ## 🙏 Credits
 
