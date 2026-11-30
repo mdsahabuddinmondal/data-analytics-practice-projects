@@ -91,7 +91,7 @@ The dashboard provides an overview of:
 
 ## 🙏 Credits
 
-This is a guided practice project created with the help of my instructor.
+Special thanks to **[Satish Dhawale](https://www.linkedin.com/in/satish-dhawale/), Founder of SkillCourse**, for providing the tutorial and guidance that helped me complete this practice project.
 
 I developed and explored this dashboard as part of my journey to improve my Microsoft Excel and Data Analytics skills.
 
