@@ -137,7 +137,10 @@ All SQL queries used in this project are available here:
 - Learned to analyze relational datasets using PostgreSQL.
 - Gained hands-on experience in extracting business insights from raw data.
 
-## 🙏 Acknowledgements
+## 🙏 Credits & Acknowledgements
 
-**Project Credit:**
+Special thanks to **[Satish Dhawale](https://www.linkedin.com/in/satish-dhawale/)**, Founder of **SkillCourse**, for providing the tutorial and guidance that helped me complete this practice project.
+
+I completed this project as part of my ongoing journey to strengthen my Microsoft Excel and Data Analytics skills.
+
 
