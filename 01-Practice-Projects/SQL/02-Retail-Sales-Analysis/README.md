@@ -2,151 +2,161 @@
 
 ## 📌 Project Overview
 
-This project focuses on analyzing retail sales data using SQL to explore sales performance, customer purchasing behavior, product categories, and transaction trends.
+This project focuses on analyzing retail sales data using SQL in PostgreSQL. The main objective was to clean the dataset, perform data analysis, and extract meaningful business insights by answering different business-related questions.
 
-Using PostgreSQL, I performed data cleaning and analysis on retail sales data to extract meaningful business insights and answer important business questions.
+This is a Guided Practice Project completed as part of my journey towards becoming a Data Analyst.
 
-> **Project Type:** Guided Practice Project  
-> **Tool:** PostgreSQL  
-> **Query Tool:** pgAdmin 4  
-> **Domain:** Retail Sales Analytics
+## 🛠️ Project Details
+
+- **Project Type:** Guided Practice Project
+- **Tool:** PostgreSQL (pgAdmin 4)
+- **Language:** SQL
+- **Domain:** Retail Sales Analytics
+- **Dataset:** Retail Sales Data
+- **Total Records:** 1,997 (after cleaning)
+- **Status:** Completed
 
 ## 🎯 Project Objectives
 
-- Analyze overall retail sales performance.
-- Calculate total sales revenue across product categories.
-- Understand customer purchasing behavior.
+The main objectives of this project were:
+
+- Create a table and import retail sales data.
+- Clean the dataset by handling NULL values.
+- Standardize inconsistent gender values.
+- Analyze sales performance across different product categories.
+- Identify customer purchasing patterns.
+- Analyze monthly sales trends.
 - Identify top customers based on total sales.
-- Analyze monthly sales trends and identify the best-selling month.
-- Explore gender-wise and category-wise transactions.
-- Analyze sales distribution across different time shifts.
+- Understand sales distribution across different time shifts.
 
-## 🗂️ Dataset Overview
+## 📂 Dataset Information
 
-This project uses a retail sales dataset containing transaction details, customer information, product categories, and sales amounts.
+The project uses a retail sales dataset containing transaction-level information.
 
-| Dataset Attribute | Details |
+**Dataset File:** `Raw Data.csv`
+
+**Key Columns:**
+
+| Column Name | Description |
 |---|---|
-| Total Records | 1,997 |
-| Total Columns | 11 |
-| Dataset Format | CSV |
-| Domain | Retail Sales |
+| transaction_id | Unique transaction ID |
+| sale_date | Date of the transaction |
+| sale_time | Time of the transaction |
+| customer_id | Unique customer ID |
+| gender | Customer gender |
+| age | Customer age |
+| category | Product category |
+| price_per_unit | Price per unit |
+| quantity | Number of units purchased |
+| cogs | Cost of goods sold |
+| total_sale | Total sales amount |
 
-**Dataset File:**
+## 🧹 Data Cleaning
 
-- [retail_sales.csv](Dataset/retail_sales.csv)
+Before performing the analysis, I carried out the following data-cleaning steps:
 
-## 🛠️ Tools & Technologies
+- Checked the dataset for missing (NULL) values.
+- Removed records containing NULL values.
+- Standardized gender values by replacing 'M' with 'Male' and 'F' with 'Female'.
+- Verified the cleaned dataset.
 
-- PostgreSQL
-- pgAdmin 4
-- SQL
+After cleaning, the dataset contained **1,997 records**.
 
-## 💡 SQL Concepts & Skills Used
+## 📊 SQL Analysis & Business Questions
+
+I used SQL queries to answer the following 10 business questions:
+
+**Q1.** Retrieve all records from the retail sales dataset.
+
+**Q2.** Retrieve all transactions made by customers who purchased products from the Clothing category with a quantity greater than 4 in November 2022.
+
+**Q3.** Calculate the total sales revenue and the total number of transactions for each product category.
+
+**Q4.** Find the average age of customers who purchased products from the Beauty category.
+
+**Q5.** Retrieve all transactions where total sales exceeded 1,000.
+
+**Q6.** Calculate the total number of transactions made by each gender in each product category.
+
+**Q7.** Calculate total monthly sales for each year and identify the best-selling month in each year.
+
+**Q8.** Identify the top 5 customers based on their highest total sales.
+
+**Q9.** Calculate the number of unique customers who purchased products from each category.
+
+**Q10.** Categorize transactions into Morning, Afternoon, and Evening shifts and count the orders in each shift.
+
+## 💡 Key SQL Concepts Used
+
+Throughout this project, I practiced and applied the following SQL concepts:
 
 - CREATE TABLE
 - SELECT
 - WHERE
-- UPDATE
 - DELETE
-- DISTINCT
-- ORDER BY
+- UPDATE
+- IS NULL
 - GROUP BY
-- Aggregate Functions (SUM, AVG, COUNT)
-- ROUND
-- BETWEEN
+- ORDER BY
+- HAVING
 - LIMIT
-- CTE (Common Table Expression)
-- Window Functions (RANK)
-- EXTRACT
+- DISTINCT
+- COUNT()
+- COUNT(DISTINCT)
+- SUM()
+- AVG()
+- ROUND()
 - CASE WHEN
-
-## 📊 Business Questions & Analysis
-
-The following analyses were performed to explore different aspects of retail sales:
-
-1. **Daily Sales Analysis** – Retrieve all sales transactions made on November 5, 2022.
-2. **Clothing Sales Analysis** – Identify clothing transactions with quantities greater than 2 during November 2022.
-3. **Category-wise Sales Analysis** – Calculate total sales revenue and transaction counts for each product category.
-4. **Customer Age Analysis** – Calculate the average age of customers purchasing Beauty products.
-5. **High-value Transactions** – Identify transactions with total sales exceeding 1000.
-6. **Gender-wise Transaction Analysis** – Calculate transaction counts by gender and product category.
-7. **Monthly Sales Analysis** – Calculate monthly sales and identify the best-selling month for each year using CTE and RANK().
-8. **Top 5 Customer Analysis** – Identify the top five customers based on total sales.
-9. **Unique Customer Analysis** – Calculate the number of unique customers in each product category.
-10. **Sales by Time Shift** – Categorize transactions into Morning, Afternoon, and Evening shifts.
+- EXTRACT()
+- Common Table Expressions (CTE)
+- RANK() Window Function
 
 ## 📸 Project Screenshots
 
-The following screenshots showcase the dataset, data cleaning process, SQL queries, and analysis results.
-
 ### 1. Table Creation & Dataset Preview
 
-![Table Creation and Dataset Preview](Screenshots/01-Table-Creation-and-Dataset-Preview.webp)
+![Table Creation and Dataset Preview](Screenshots/01-Table-Creation-and-Dataset-Preview.png)
 
 ### 2. Data Cleaning
 
-![Data Cleaning](Screenshots/02-Data-Cleaning.webp)
+![Data Cleaning](Screenshots/02-Data-Cleaning.png)
 
 ### 3. Category-wise Sales Analysis
 
-![Category-wise Sales Analysis](Screenshots/03-Category-wise-Sales-Analysis.webp)
+![Category-wise Sales Analysis](Screenshots/03-Category-wise-Sales-Analysis.png)
 
-### 4. Gender-wise Transactions
+### 4. Gender-wise Transaction Analysis
 
-![Gender-wise Transactions](Screenshots/04-Gender-wise-Transactions.webp)
+![Gender-wise Transactions](Screenshots/04-Gender-wise-Transactions.png)
 
 ### 5. Monthly Sales Analysis
 
-![Monthly Sales Analysis](Screenshots/05-Monthly-Sales-Analysis.webp)
+![Monthly Sales Analysis](Screenshots/05-Monthly-Sales-Analysis.png)
 
 ### 6. Top 5 Customers Analysis
 
-![Top 5 Customers Analysis](Screenshots/06-Top-5-Customers-Analysis.webp)
+![Top 5 Customers Analysis](Screenshots/06-Top-5-Customers-Analysis.png)
 
 ### 7. Sales by Time Shift
 
-![Sales by Time Shift](Screenshots/07-Sales-by-Time-Shift.webp)
+![Sales by Time Shift](Screenshots/07-Sales-by-Time-Shift.png)
 
-## 📁 Project Structure
+## 📈 Key Findings
 
-```text
-02-Retail-Sales-Analysis/
-│
-├── Dataset/
-│   └── retail_sales.csv
-│
-├── Screenshots/
-│   ├── 01-Table-Creation-and-Dataset-Preview.webp
-│   ├── 02-Data-Cleaning.webp
-│   ├── 03-Category-wise-Sales-Analysis.webp
-│   ├── 04-Gender-wise-Transactions.webp
-│   ├── 05-Monthly-Sales-Analysis.webp
-│   ├── 06-Top-5-Customers-Analysis.webp
-│   └── 07-Sales-by-Time-Shift.webp
-│
-├── Retail Sales Analysis.sql
-└── README.md
-```
+Based on the SQL analysis:
 
-## 📚 SQL Query File
-
-All SQL queries used in this project are available here:
-
-[Retail Sales Analysis.sql](Retail%20Sales%20Analysis.sql)
-
-## 🎓 Key Learnings
-
-- Practiced data cleaning using SQL.
-- Improved understanding of aggregate functions and GROUP BY.
-- Learned to use CTEs and window functions for monthly sales analysis.
-- Gained practical experience in analyzing customer purchasing behavior.
-- Practiced solving business-related questions using PostgreSQL.
+- **Electronics** generated the highest total sales revenue among the three product categories, with 313,810.
+- **Clothing** recorded the highest number of transactions, with 701 orders.
+- December was the best-selling month in both 2022 and 2023.
+- Evening transactions recorded the highest order volume, with 1,062 orders.
+- The dataset contains 1,997 records after data cleaning.
 
 ## 🙏 Acknowledgements
 
-This project was completed as a guided practice project as part of my ongoing Data Analytics learning journey.
+Special thanks to **[Shakthi Sharma](https://www.linkedin.com/in/shakthi-sharma/), Trainer at SkillCourse**, for providing the tutorial and guidance that helped me complete this guided practice project.
+
+I completed this project by following the tutorial and practicing the SQL queries independently to improve my understanding of data cleaning and data analysis.
 
 ---
 
-⭐ **SQL Practice Project | Data Analytics Learning Journey**
+⭐ **SQL Practice Project | Data Analytics Journey**
