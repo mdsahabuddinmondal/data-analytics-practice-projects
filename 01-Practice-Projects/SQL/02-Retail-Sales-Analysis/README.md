@@ -33,7 +33,7 @@ The main objectives of this project were:
 
 The project uses a retail sales dataset containing transaction-level information.
 
-**Dataset File:**  ![Raw Data.csv](https://github.com/mdsahabuddinmondal/data-analytics-practice-projects/blob/main/01-Practice-Projects/SQL/02-Retail-Sales-Analysis/Raw%20Data.csv)
+**Dataset File:**  [Raw Data.csv](https://github.com/mdsahabuddinmondal/data-analytics-practice-projects/blob/main/01-Practice-Projects/SQL/02-Retail-Sales-Analysis/Raw%20Data.csv)
 
 **Key Columns:**
 
