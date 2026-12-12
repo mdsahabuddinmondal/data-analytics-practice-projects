@@ -133,14 +133,6 @@ This is a guided practice project created as part of my Data Analytics learning 
 
 Special thanks to **[Shakthi Sharma](https://www.linkedin.com/in/shakthi-sharma/)** for sharing valuable Excel dashboard concepts and practical guidance throughout this learning process.
 
-## 👨‍💻 About Me
-
-**Md Sahabuddin Mondal**
-
-I'm learning Data Analytics and building hands-on practice projects to improve my skills in Excel, SQL, and Power BI.
-
-- **GitHub:** [mdsahabuddinmondal](https://github.com/mdsahabuddinmondal)
-
 ---
 
-*Learning by doing, improving with every project. 🌱*
+**Thanks for visiting! Feel free to explore the project. 😊**
