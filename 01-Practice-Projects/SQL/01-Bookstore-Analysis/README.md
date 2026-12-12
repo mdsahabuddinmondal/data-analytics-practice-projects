@@ -145,6 +145,6 @@ This project was completed independently by following the tutorial as part of my
 
 ---
 
-⭐ **SQL Practice Project | Data Analytics Learning Journey**
+**Thanks for visiting! Feel free to explore the project. 😊**
 
 
