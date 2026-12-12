@@ -148,6 +148,6 @@ This dashboard was recreated independently as part of my ongoing journey towards
 
 ---
 
-⭐ **First Power BI Practice Project | Data Analytics Portfolio**
+**Thanks for visiting! Feel free to explore the project. 😊**
 
 
