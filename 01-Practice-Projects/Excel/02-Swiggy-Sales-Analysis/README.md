@@ -4,7 +4,7 @@ An interactive Excel dashboard for analyzing sales performance, customer ratings
 
 ## 🖼️ Dashboard Preview
 
-![Swiggy Sales Analysis](images/Dashboard-Preview.png)
+![02-Swiggy-Sales-Analysis](Dashboard-Preview.png)
 
 ## 📌 Project Overview
 
