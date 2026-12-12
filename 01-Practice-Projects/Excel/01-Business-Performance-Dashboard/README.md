@@ -1,16 +1,12 @@
 # 📊 Business Performance Dashboard | Excel
 
-<p align="center">
-  <strong>An Interactive Business Performance & Profitability Dashboard Built with Microsoft Excel</strong>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft-Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel">
-  <img src="https://img.shields.io/badge/Project-Data%20Analytics-blue?style=for-the-badge" alt="Data Analytics">
-  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Completed">
-</p>
-
 ---
+
+## 📸 Dashboard Preview
+
+<p align="center">
+  <img src="dashboard-preview.png" alt="Business Performance Dashboard Preview" width="100%">
+</p>
 
 ## 📌 Project Overview
 
@@ -95,12 +91,6 @@ The dashboard helps explore:
 - Revenue contribution by sales channel.
 - Regional differences in business performance.
 
-## 📸 Dashboard Preview
-
-<p align="center">
-  <img src="dashboard-preview.png" alt="Business Performance Dashboard Preview" width="100%">
-</p>
-
 ## 📁 Project Files
 
 | File | Description |
@@ -120,16 +110,12 @@ Through this project, I gained practical experience in:
 - Analysing business performance and profitability.
 - Presenting data through effective visual storytelling.
 
-## 🙏 Credits & Acknowledgements
+## 🎓 Credits & Acknowledgement
 
-Special thanks to **[Satish Dhawale](https://www.linkedin.com/in/satish-dhawale/)**, Founder of **SkillCourse**, for providing the tutorial and guidance that helped me complete this practice project.
+This is a guided practice project created as part of my Data Analytics learning journey.
 
-I completed this project as part of my ongoing journey to strengthen my Microsoft Excel and Data Analytics skills.
+Special thanks to **[Shakthi Sharma](https://www.linkedin.com/in/shakthi-sharma/)** for sharing valuable Excel dashboard concepts and practical guidance throughout this learning process.
 
 ---
 
-<p align="center">
-  <strong>📊 First Excel Practice Project | Data Analytics Learning Journey</strong>
-  <br>
-  <sub>Learning • Analysing • Improving</sub>
-</p>
+**Thanks for visiting! Feel free to explore the project. 😊**
