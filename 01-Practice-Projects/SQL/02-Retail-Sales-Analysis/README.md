@@ -159,4 +159,4 @@ I completed this project by following the tutorial and practicing the SQL querie
 
 ---
 
-⭐ **SQL Practice Project | Data Analytics Journey**
+**Thanks for visiting! Feel free to explore the project. 😊**
