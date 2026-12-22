@@ -175,4 +175,4 @@ Special thanks to **[Ayushi Jain](https://www.linkedin.com/in/ayushijain14/)** a
 
 ---
 
-**Thanks for visiting! Feel free to explore the project.**
+**Thanks for visiting! Feel free to explore the project. 😊**
