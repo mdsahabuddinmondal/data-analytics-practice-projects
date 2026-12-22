@@ -21,14 +21,9 @@ This project uses three datasets:
 
 | Dataset | Description |
 |---|---|
-| Books.csv | Contains information about books, including titles, authors, genres, prices, and stock. |
-| Customers.csv | Contains customer-related information. |
-| Orders.csv | Contains order-related information, including book purchases and quantities. |
-
-**Dataset Files:**
-- [Books.csv](Dataset/Books.csv)
-- [Customers.csv](Dataset/Customers.csv)
-- [Orders.csv](Dataset/Orders.csv)
+| [Books.csv](Dataset/Books.csv) | Contains information about books, including titles, authors, genres, prices, and stock. |
+| [Customers.csv](Dataset/Customers.csv) | Contains customer-related information. |
+| [Orders.csv](Dataset/Orders.csv) | Contains order-related information, including book purchases and quantities. |
 
 ## 🛠️ Tools & Technologies
 
