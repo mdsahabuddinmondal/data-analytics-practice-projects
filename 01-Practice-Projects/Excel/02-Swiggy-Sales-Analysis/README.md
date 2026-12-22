@@ -125,7 +125,7 @@ Through this practice project, I gained hands-on experience in:
 | File / Folder | Description |
 |---|---|
 | [Swiggy_Sales_Analysis.xlsx](Swiggy_Sales_Analysis.xlsx) | Excel workbook containing the raw dataset, Pivot Tables, and interactive dashboard. |
-| [images/Dashboard-Preview.png](images/Dashboard-Preview.png) | Dashboard preview image. |
+| [Dashboard-Preview.png](Dashboard-Preview.png) | Dashboard preview image. |
 
 ## 🎓 Credits & Acknowledgement
 
