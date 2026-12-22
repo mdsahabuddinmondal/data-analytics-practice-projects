@@ -151,8 +151,8 @@ Through this practice project, I gained hands-on experience in:
 
 | File / Folder | Description |
 |---|---|
-| `Mobile-Sales-Analysis.pbix` | Power BI project file containing the data model, DAX measures, and interactive dashboard. |
-| `Dashboard-Preview.png` | Dashboard preview image. |
+| [Mobile-Sales-Analysis.pbix](Mobile-Sales-Analysis.pbix) | Power BI project file containing the data model, DAX measures, and interactive dashboard. |
+| [Dashboard-Preview.png](Dashboard-Preview.png) | Dashboard preview image. |
 
 ## 🎓 Credits & Acknowledgement
 
