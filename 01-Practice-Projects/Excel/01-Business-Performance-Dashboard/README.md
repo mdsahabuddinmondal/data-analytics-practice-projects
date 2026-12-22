@@ -107,7 +107,7 @@ Through this practice project, I gained hands-on experience in:
 | File / Folder | Description |
 |---|---|
 | [Business-Performance-Dashboard.xlsx](Business-Performance-Dashboard.xlsx) | Complete Excel workbook containing the original dataset, Pivot Tables, and interactive dashboard. |
-| `dashboard-preview.png` | Dashboard preview image. |
+| [dashboard-preview.png](dashboard-preview.png) | Dashboard preview image. |
 
 ## 🎓 Credits & Acknowledgement
 
